@@ -3,6 +3,7 @@
         <div class="modal-template" data-img-popup>
             <div
                 x-show="open"
+                @keydown.escape.window="open = false"
                 x-transition:enter="transition ease-out duration-250"
                 x-transition:enter-start="opacity-0 scale-95"
                 x-transition:enter-end="opacity-100 scale-100"
